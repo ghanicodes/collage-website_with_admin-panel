@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghani Institute of Technology (GIT)UNI</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-graduation-cap logo-icon"></i>
+                    <span class="logo-text">Ghani Institute of Technology (GIT)</span>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="admit-card.html" style="display: none;" id="downloadCard">Download Id Card</a></li>
+                </ul>
+
+
+                <!-- Logout  icon -->
+<!-- ========== USER DROPDOWN (HIDDEN BY DEFAULT) ========== -->
+<div id="userDropdown" style="display: none; position: relative; margin-right: -140px;">
+  <img
+    id="userAvatar"
+    src="https://www.w3schools.com/howto/img_avatar.png"
+    alt="User Avatar"
+    style="width: 40px; height: 40px; border-radius: 50%; cursor: pointer;"
+  />
+  <div
+    id="dropdownMenu"
+    style="display: none; position: absolute; top: 50px; right: 0; background: white; border: 1px solid #ccc; padding: 10px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); z-index: 999;"
+  >
+    <button
+      id="logoutBtn"
+      style="background: #0c65e2; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer;"
+    >
+      Logout
+    </button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="mobile-toggle">
+        <i class="fas fa-bars"></i>
+        </div>
+        </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Shape Your Future With Excellence</h1>
+            <p>Horizon University provides world-class education with state-of-the-art facilities, experienced faculty, and a vibrant campus life that prepares students for global success.</p>
+            <div class="hero-btns">
+                <a href="sign-up.html" class="btn">Apply Now</a>
+                <a href="#departments" class="btn btn-outline">Explore Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Academic Departments</h2>
+                <p>Discover our diverse range of academic programs designed to meet the demands of the modern world.</p>
+            </div>
+            
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Engineering">
+                    </div>
+                    <div class="card-content">
+                        <h3>Engineering & Technology</h3>
+                        <p>Cutting-edge programs in Computer Science, Mechanical, Electrical, and Civil Engineering with industry collaborations.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Business">
+                    </div>
+                    <div class="card-content">
+                        <h3>Business & Management</h3>
+                        <p>Develop leadership skills with our AACSB-accredited programs in Finance, Marketing, and Entrepreneurship.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Health Sciences">
+                    </div>
+                    <div class="card-content">
+                        <h3>Health Sciences</h3>
+                        <p>Prepare for careers in Medicine, Nursing, Pharmacy, and Public Health with our advanced facilities.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="card">
+                  <div class="card-img">
+                    <img src="./images/law.avif" alt="Law">
+                  </div>
+                  <div class="card-content">
+                    <h3>Law and Politics</h3>
+                    <p>Gain legal expertise and courtroom experience with renowned faculty guidance.</p>
+                    <a href="#" class="btn">Learn More</a>
+                  </div>
+                </div>
+                
+
+                  <!-- Card 5 -->
+                <div class="card">
+               <div class="card-img">
+                 <img src="./images/computer.avif" alt="Computer Science">
+               </div>
+               <div class="card-content">
+                 <h3>Computer Science</h3>
+                 <p>Explore programming, AI, cybersecurity, and software engineering in cutting-edge labs.</p>
+                 <a href="#" class="btn">Learn More</a>
+               </div>
+             </div>
+                <!-- Card 6 -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Arts">
+                    </div>
+                    <div class="card-content">
+                        <h3>Arts & Humanities</h3>
+                        <p>Explore creativity through programs in Literature, History, Fine Arts, and Performing Arts.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="./images/about.avif" alt="Campus">
+                </div>
+                <div class="about-text">
+                    <h2>About Horizon University</h2>
+                    <p>Founded in 1985, Horizon University has established itself as a premier institution of higher learning, committed to academic excellence, research innovation, and community engagement.</p>
+                    <p>Our 200-acre campus features state-of-the-art facilities, modern research labs, and collaborative learning spaces designed to foster creativity and critical thinking.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>15,000+</h3>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1,200+</h3>
+                            <p>Faculty</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>90+</h3>
+                            <p>Programs</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn" style="margin-top: 20px;">Discover Our Campus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Have questions about our programs, admissions, or campus life? Reach out to our team.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>123 Education Boulevard<br>Academic City, AC 54321</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <p>Admissions: (555) 123-4567<br>Main: (555) 987-6543</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>admissions@horizonuni.edu<br>info@horizonuni.edu</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Office Hours</h4>
+                            <p>Monday-Friday: 8:30 AM - 5:00 PM<br>Saturday: 10:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Enter subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Your message here..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Horizon University</h4>
+                    <p>Committed to excellence in education, research, and innovation since 1985. Preparing students to become leaders in their fields and make a positive impact on society.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Academic Programs</a></li>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Tuition & Fees</a></li>
+                        <li><a href="#">Campus Life</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Career Services</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">Alumni Network</a></li>
+                        <li><a href="#">Research Centers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates, events, and news.</p>
+                    <form>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email Address">
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <div class="container">
+                <p>&copy; 2023 Horizon University. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> for Education</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js" type="module"></script>
+
+</body>
+</html>
